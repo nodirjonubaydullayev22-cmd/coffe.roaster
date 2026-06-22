@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #FEFCF7;
+    color: #333D4B;
+    padding: 20px;
+}
+
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-bottom: 40px;
+}
+
+.site_logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.site_menu_list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.site_menu_list a {
+    text-decoration: none;
+    color: #83888F;
+    font-weight: bold;
+}
+
+
+.main_umumiy {
+    background-color: #2C343E;
+    border-radius: 10px;
+    padding: 60px;
+    margin-bottom: 80px;
+}
+
+.main_heading {
+    color: #FEFCF7;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.main_text {
+    color: #FEFCF7;
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.main_button {
+    background-color: #0E8784;
+    color: #FEFCF7;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+.collection_umumiy {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.collection_umumiy>img {
+    margin-bottom: 40px;
+    max-width: 100%;
+}
+
+.collection_cards_wrapper {
+    display: flex;
+    gap: 30px;
+}
+
+.collection_card {
+    flex: 1;
+    text-align: center;
+}
+
+.collection_card img {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+
+.why_umumiy {
+    background-color: #2C343E;
+    border-radius: 10px;
+    padding: 60px 40px;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.why_umumiy h2 {
+    color: #FEFCF7;
+    margin-bottom: 15px;
+}
+
+.why_umumiy>p {
+    color: #FEFCF7;
+    margin-bottom: 40px;
+}
+
+.why_cards_wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.why_card {
+    flex: 1;
+    background-color: #0E8784;
+    color: #FEFCF7;
+    padding: 30px 20px;
+    border-radius: 8px;
+}
+
+.why_card img {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+
+
+.how_umumiy {
+    margin-bottom: 80px;
+}
+
+.how_umumiy h3 {
+    color: #83888F;
+    margin-bottom: 30px;
+}
+
+.how_progress_bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    width: 60%;
+}
+
+.progress_circle {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #0E8784;
+    border-radius: 50%;
+}
+
+.progress_line {
+    flex: 1;
+    height: 2px;
+    background-color: #FDD6BA;
+}
+
+
+.how_cards_wrapper {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.how_card {
+    flex: 1;
+}
+
+.how_card img {
+    height: 40px;
+    margin-bottom: 15px;
+}
+
+
+.footer_umumiy {
+    background-color: #2C343E;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FEFCF7;
+}
+
+.footer_menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.aga {
+    text-decoration: none;
+    color: #bfc5cc;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.footer_socials {
+    display: flex;
+    gap: 15px;
+}
+
+.footer_socials a img {
+    width: 20px;
+    height: 20px;
+}
